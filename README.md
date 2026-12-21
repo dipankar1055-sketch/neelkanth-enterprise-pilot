@@ -355,3 +355,12 @@ Maintained by **Dipankar Kundu** – Neelkanth Governance Initiative
 For inquiries: [LinkedIn](https://www.linkedin.com/in/dipankar2026p)
 
 **#MehendiPrinciple | #LongewalaDoctrine | #GumnamKuheliPrinciple | #NeelkanthProtocol**
+
+
+## ⚛️ Quantum Readiness & Post-Quantum Governance
+
+The V4.4 pilot now includes a **proposed quantum-readiness governance extension**. It covers cryptographic asset discovery, post-quantum cryptography (PQC) migration governance, cryptographic agility, Authority/Policy/Model Anchors, Trace-ID/HAT-ID evidence, CHARLIE drift monitoring, DELTA reconciliation, fallback boundaries, and independent verification.
+
+**Status:** design specification only. The pilot is not represented as quantum-safe or as implementing PQC. SHA-256-linked Trace-ID and HAT-ID are not claimed to be quantum-proof cryptographic controls.
+
+Canonical specification: [docs/quantum-readiness-governance.md](docs/quantum-readiness-governance.md).
