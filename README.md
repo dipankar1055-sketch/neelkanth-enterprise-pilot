@@ -1,5 +1,7 @@
 # 🏛️ Neelkanth Enterprise Pilot – Governance‑as‑Code Operating System
 
+<a href="https://lounge.ai/@dipankar1055-sketch"><img src="https://lounge.ai/api/badge/dipankar1055-sketch" alt="Dipankar Kundu on AI Lounge" height="28"></a>
+
 **Deterministic · Auditable · Resilient**  
 *Enterprise governance layer for BFSI, GCC, BPM, and AI‑enabled operations*
 
