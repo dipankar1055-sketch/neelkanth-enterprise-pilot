@@ -16,6 +16,9 @@
 
 ## 📌 Executive Summary
 
+**Repository maturity boundary:** this repository documents a pilot-design / prototype workstream. The word “Pilot” in the repository name is not evidence of an authorised external pilot, customer deployment or production operation. Such a claim requires written authorisation and the evidence specified in the [claims maturity standard](https://github.com/dipankar1055-sketch/neelkanth-quantum-governance/blob/main/docs/claims-maturity-and-evidence-standard.md).
+
+
 The **Neelkanth Protocol** is not an application – it is a **governance operating system**. It replaces institutional trust with **verifiable, deterministic logic**. Built on the **#MehendiPrinciple**, **#LongewalaDoctrine**, and **#GumnamKuheliPrinciple**, this pilot edition transforms compliance from reactive reporting into **autonomous Governance‑as‑Code**.
 
 | Locked Baseline | Value |
