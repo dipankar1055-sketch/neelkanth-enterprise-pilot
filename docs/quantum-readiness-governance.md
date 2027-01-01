@@ -35,6 +35,14 @@ The governing principle remains:
 
 > Monitoring is not authorisation. A cryptographic-health dashboard does not prove that a consequential change was approved, correctly implemented, or independently verified.
 
+## 2A. Neelkanth programme workstreams
+
+The broader Neelkanth Quantum Readiness & Cryptographic Governance Programme uses eight proposed workstreams: **Q1 Regulatory Intelligence; Q2 Cryptographic Discovery; Q3 Risk Intelligence; Q4 Migration Governance; Q5 Vendor Assurance; Q6 Operational Resilience; Q7 Workforce Capability; and Q8 Accountable Evidence**.
+
+These are Neelkanth's proposed operating workstreams, not RBI-prescribed workstreams and not a restatement of RBI's SETU pillars. Their intended deliverables and boundaries are maintained in the [canonical programme README](https://github.com/dipankar1055-sketch/neelkanth-quantum-governance#neelkanth-quantum-readiness--cryptographic-governance-programme).
+
+Each workstream remains a proposed programme structure unless its individual deliverables are evidenced at a higher maturity level. Apply the [Neelkanth Claims Maturity and Evidence Standard](https://github.com/dipankar1055-sketch/neelkanth-quantum-governance/blob/main/docs/claims-maturity-and-evidence-standard.md).
+
 ## 3. Quantum risk model
 
 ### 3.1 Cryptographic exposure
